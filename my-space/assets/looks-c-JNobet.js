@@ -1,0 +1,1 @@
+var e=[`m1`,`f1`,`m2`,`f2`,`m3`,`f3`,`m4`,`f4`,`m5`,`f5`,`m6`,`f6`],t=t=>typeof t==`string`&&e.includes(t),n=n=>t(n)?n:e[0],r=e=>`./walk/people/${e}.webp`;export{n,r,e as t};

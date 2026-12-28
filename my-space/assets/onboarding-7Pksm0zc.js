@@ -1,0 +1,1 @@
+var e=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;function t(t){return e.test(t.trim())}function n(e,t){let n=e.toLowerCase().replace(/[^a-z0-9]+/g,`_`).replace(/^_|_$/g,``).slice(0,34)||`question`,r=n,i=2;for(;t.has(r);)r=`${n.slice(0,34)}_${i++}`;return t.add(r),r}export{n,t};
